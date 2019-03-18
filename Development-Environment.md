@@ -7,6 +7,7 @@ The project uses GitFlow and Maven, which may be new to developers. But it's not
 - In a command line, "cd" to the generate-domino-update-site folder which contains the pom.xml.
 - Issue the command `mvn install` to build the repo and the code we'll be using in the next command.
 - Issue the third command which runs a jar file. The Dsrc parameter set to the <domino> folder of your folder, which contains the notes.ini. The Ddest parameter is where you want to write the output to. Remember this, we'll need it later. I use C:\UpdateSite on Windows.
+Example command: _mvn org.openntf.p2:generate-domino-update-site:generateUpdateSite -Dsrc="C:\Program Files\IBM\Domino" -Ddest="C:\UpdateSite"_
 5. Install [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/). The good thing about Eclipse is you can install multiple versions and since the blog was first written in 2014 Eclipse is now an installer on Windows. I'd strongly recommend the latest version.
 6. Start up Eclipse, go to Help > Eclipse Marketplace.... In the dialog, search for XPages. You will be able to install the XPages SDK plugin into Eclipse.
 7. Configure Eclipse for XPages. This requires pointing to your environment, in Windows > Preferences.
