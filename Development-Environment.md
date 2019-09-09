@@ -1,6 +1,12 @@
 The project uses GitFlow and Maven, which may be new to developers. But it's not just a case of downloading the project and opening it. There are two other projects required for setting up the environment - XPages SDK to map to a Domino target platform and the Domino plugins as a p2 repository so Maven can use them. The following is adapted from an [OpenNTF Blog from November 2014](https://openntf.org/main.nsf/blog.xsp?permaLink=PWIS-9QZTH2).
 
-1. You will need a Java SDK. Oracle licensing has changed. You should use [OpenJ9](https://www.eclipse.org/openj9/), which is the basis also of the Domino Java JRE. There is a version of Java 8 available.
+1. You will need a Java SDK. Oracle licensing has changed. You should use [OpenJ9](https://www.eclipse.org/openj9/), which is the basis also of the Domino Java JRE. There is a version of Java 8 available. During installation, ensure the option to set JAVA_HOME environment variable is ticked, if this is the first Java version installation you're doing. 
+<details>
+    <summary>Did I Get This Right?</summary>
+
+    You can check by, after installing, opening up a new command prompt window and running the command `SET JAVA_HOME`. If it returns a filepath, the environment variable is set. If it says the environment variable is not defined, it needs setting.
+#### How Do I Fix This?    
+Re-running the installer should allow you to change the options, including setting this environment variable. Alternatively, you can set it manually (it's widely documented on the internet).
 2. You will need a version of Git that includes the AVH Edition of GitFlow (https://github.com/petervanderdoes). It is included in [Git for Windows](https://gitforwindows.org/) as of 2.6.4 - in SourceTree, Tools > Options, Git tab, "Git Version" at the bottom will show you that. For other platforms, see [installation instructions](https://github.com/petervanderdoes/gitflow-avh/wiki).
 3. You will also need Maven. For building the Extension Library, it's possible to build in Eclipse if you wish, but Maven build commands are very straightforward. But Maven is needed to create the Domino plugins as a p2 repository. These cannot be circulated by OpenNTF. Download and install from the [Maven site](https://maven.apache.org/).
 4. Strongly recommended is using a local Domino server. The Community Edition is free, start [here](Try today for 30 days at no cost and join us in the next era of rapid application development.]. Download and install.
