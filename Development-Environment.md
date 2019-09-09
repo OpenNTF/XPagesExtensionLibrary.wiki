@@ -2,7 +2,7 @@ The project uses GitFlow and Maven, which may be new to developers. But it's not
 
 1. You will need a Java SDK. Oracle licensing has changed. You should use [OpenJ9](https://www.eclipse.org/openj9/), which is the basis also of the Domino Java JRE. There is a version of Java 8 available. During installation, ensure the option to set JAVA_HOME environment variable is ticked, if this is the first Java version installation you're doing. 
 <details>
-<summary style="font-weight:bold">Did I Get This Right?</summary>
+<summary>**Did I Get This Right?**</summary>
 
 You can check by, after installing, opening up a new command prompt window and running the command `SET JAVA_HOME`. If it returns a filepath, the environment variable is set. If it says the environment variable is not defined, it needs setting.
 #### How Do I Fix This?    
